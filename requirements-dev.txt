@@ -1,0 +1,9 @@
+-r requirements.txt
+pytest>=8,<10
+pytest-qt>=4.4
+pytest-timeout>=2.3
+pyinstaller>=6.6
+# only needed to regenerate the PDF guide (scripts/generate_pdf.py)
+reportlab>=4
+arabic-reshaper>=3.0
+python-bidi>=0.6
